@@ -4,7 +4,7 @@
 
 **AAV1–AAV9 VP1 dizilerinin hizalama, filogenetik ve bileşim çıktıları**
 
-**Araştırmacı:** Alperen Göçmen  ·  **Yürütücü:** Irmak Şevval Topçu
+**Araştırmacı:** Alperen Göçmen  ·  **Yürütücü:** Irmak Şevval Topcu
 
 [![Dil](https://img.shields.io/badge/dil-Türkçe-2E7D32)](#)
 [![Durum](https://img.shields.io/badge/durum-keşifsel%20analiz-6A5ACD)](#)
