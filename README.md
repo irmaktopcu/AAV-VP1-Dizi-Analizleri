@@ -1,86 +1,87 @@
 <div align="center">
 
-# AAV VP1 Karşılaştırmalı Analizi
+# AAV VP1 Comparative Analysis
 
-**AAV1–AAV9 VP1 dizilerinin hizalama, filogenetik ve bileşim çıktıları**
+**Alignment, phylogenetic, and composition outputs of AAV1–AAV9 VP1 sequences**
 
-**Araştırmacı:** Alperen Göçmen  ·  **Yürütücü:** Irmak Şevval Topcu
+**Researcher:** Alperen Göçmen  ·  **Supervisor:** Irmak Şevval Topcu
 
-[![Dil](https://img.shields.io/badge/dil-Türkçe-2E7D32)](#)
-[![Durum](https://img.shields.io/badge/durum-keşifsel%20analiz-6A5ACD)](#)
-[![İçerik](https://img.shields.io/badge/içerik-hizalama%20%7C%20filogeni%20%7C%20bileşim-1565C0)](#)
+[![Language](https://img.shields.io/badge/language-English-2E7D32)](#)
+[![Status](https://img.shields.io/badge/status-exploratory%20analysis-6A5ACD)](#)
+[![Content](https://img.shields.io/badge/content-alignment%20%7C%20phylogeny%20%7C%20composition-1565C0)](#)
+
+
 
 </div>
 
-## Proje hakkında
+## About the project
 
-Bu depo, AAV VP1 dizileri için hazırlanmış hizalama dosyalarını ve bunlardan elde edilmiş filogenetik ağaç, bileşim ve seçilim testi çıktılarının düzenli bir arşivini içerir. Amaç; AAV kapsid dizileri arasındaki benzerlikleri ve farklılıkları incelemek, analiz materyalini okunabilir ve izlenebilir biçimde bir arada tutmaktır.
+This repository contains a structured archive of sequence alignment files prepared for AAV VP1 sequences, along with the resulting phylogenetic trees, composition reports, and selection test outputs. Its purpose is to examine similarities and differences among AAV capsid sequences and to keep the analytical materials organized in a readable, traceable format.
 
-> **Analiz notu:** Depodaki PDF ve metinler dışa aktarılmış sonuçlardır. Kaynak dizi kayıtları, kullanılan yazılım sürümü ve tüm analiz parametreleri henüz belgelenmediğinden bu depo şu an tam olarak yeniden üretilebilir bir analiz iş akışı değildir.
+> **Analysis note:** The PDFs and texts in this repository are exported outputs. Because source sequence records, software versions, and complete analytical parameters have not yet been documented, this repository does not currently represent a fully reproducible analytical workflow.
+## Project team
 
-## Proje ekibi
-
-| Görev | İsim |
+| Role | Name |
 |---|---|
-| Araştırmacı | Alperen Göçmen |
-| Yürütücü | Irmak Şevval Topçu |
+| Researcher | Alperen Göçmen |
+| Supervisor | Irmak Şevval Topcu |
 
-## Depo yapısı
+## Repository structure
 
 ```text
 .
-├── alignments/       # VP1 nükleotit ve protein hizalamaları
-├── composition/      # Amino asit ve nükleotit bileşim raporları
-├── figures/          # Seçilim testi ekran görüntüsü
-├── literature-review/ # Türkçe literatür taraması
-└── trees/            # NJ ve ML filogenetik ağaç PDF'leri
+├── alignments/       # VP1 nucleotide and protein alignments
+├── composition/      # Amino acid and nucleotide composition reports
+├── figures/          # Selection test screenshot
+├── literature-review/ # Literature review
+└── trees/            # NJ and ML phylogenetic tree PDFs
 ```
 
-## İçerik rehberi
+## Contents guide
 
-| Klasör | İçerik |
+| Folder | Content |
 |---|---|
-| [`alignments/`](alignments/) | AAV VP1 hizalamaları (`.mas`) |
-| [`trees/`](trees/) | Neighbor-Joining (NJ) ve Maximum Likelihood (ML) ağaçları |
-| [`composition/`](composition/) | Amino asit/nükleotit bileşimi ve değişken konum raporları |
-| [`figures/`](figures/) | MEGA Z-test of Purifying Selection ekran görüntüsü |
-| [`literature-review/`](literature-review/) | [Türkçe literatür taraması ve proje için metodolojik değerlendirme](literature-review/literature-review-tr.md) |
+| [`alignments/`](alignments/) | AAV VP1 alignments (`.mas`) |
+| [`trees/`](trees/) | Neighbor-Joining (NJ) and Maximum Likelihood (ML) trees |
+| [`composition/`](composition/) | Amino acid/nucleotide composition and variable site reports |
+| [`figures/`](figures/) | MEGA Z-test of Purifying Selection screenshot |
+| [`literature-review/`](literature-review/) | [Literature review and methodological evaluation for the project](literature-review/literature-review-tr.md) |
 
-### Öne çıkan çıktılar
+### Featured outputs
 
-- [Neighbor-Joining ağacı](trees/aav-vp1-neighbor-joining.pdf)
-- [Maximum Likelihood ağacı](trees/aav-vp1-maximum-likelihood.pdf)
-- [Amino asit bileşimi](composition/amino-acid-composition.txt)
-- [Değişken konumlarda amino asit bileşimi](composition/amino-acid-composition-variable-sites.txt)
-- [Nükleotit bileşimi](composition/nucleotide-composition.txt)
-- [Değişken konumlarda nükleotit bileşimi](composition/nucleotide-composition-variable-sites.txt)
+- [Neighbor-Joining tree](trees/aav-vp1-neighbor-joining.pdf)
+- [Maximum Likelihood tree](trees/aav-vp1-maximum-likelihood.pdf)
+- [Amino acid composition](composition/amino-acid-composition.txt)
+- [Amino acid composition at variable sites](composition/amino-acid-composition-variable-sites.txt)
+- [Nucleotide composition](composition/nucleotide-composition.txt)
+- [Nucleotide composition at variable sites](composition/nucleotide-composition-variable-sites.txt)
 
-## Mevcut materyale ilişkin notlar
+## Notes on current materials
 
-- Bileşim raporlarının üstbilgileri veri dosyası olarak protein hizalamasının adını gösteriyor; bu durum nükleotit bileşim raporları için de geçerli. Raporları yorumlamadan önce kullanılan giriş hizalamasının türü doğrulanmalı ve gerekiyorsa analiz doğru nükleotit hizalamasıyla yeniden üretilmelidir.
-- Ekran görüntüsü MEGA'da bir saflaştırıcı seçilim Z-testinin yürütüldüğünü gösterir. Test modeli, hipotez kapsamı, boşluk işleme seçeneği ve tam istatistik tablosu bu görselden kesin olarak belirlenemediğinden görsel tek başına sonuç kanıtı sayılmamalıdır.
-- NJ ve ML PDF'leri görsel çıktılardır. Ağaçların yöntem/model ayarları, dal desteği ve köklendirme bilgileri ayrıca kaydedilmelidir.
-- Bileşim farkları tek başına seçilim mekanizmasını veya biyolojik işlevi kanıtlamaz. Yorumlar hizalama kalitesi, kodon yapısı, rekombinasyon ve uygun istatistiksel testlerle birlikte yapılmalıdır.
+- The headers of the composition reports display the name of the protein alignment as the data file; this also applies to the nucleotide composition reports. Before interpreting these reports, the type of input alignment used should be verified, and if necessary, the analysis should be regenerated using the correct nucleotide alignment.
+- The screenshot shows that a Z-test of purifying selection was conducted in MEGA. Because the test model, hypothesis scope, gap-handling option, and full statistics table cannot be definitively determined from the image alone, the visual should not be treated as standalone proof of conclusions.
+- The NJ and ML PDFs are visual outputs. Method/model settings, branch support, and rooting information for the trees should be documented separately.
+- Compositional differences alone do not prove a selection mechanism or biological function. Interpretations should be made alongside alignment quality, codon structure, recombination, and appropriate statistical tests.
 
-## Yeniden üretilebilirlik için önerilen kayıtlar
+## Recommended records for reproducibility
 
-Analizin bağımsız olarak tekrarlanabilmesi için aşağıdaki bilgilerin depoya eklenmesi önerilir:
+To allow the analysis to be independently replicated, adding the following information to the repository is recommended:
 
-1. Her dizinin veri tabanı erişim numarası, sürümü ve indirme tarihi.
-2. Ham diziler ve analizde kullanılan hizalamaların kaynakları.
-3. MEGA ve diğer yazılımların sürümleri.
-4. Ağaç kurma, bootstrap/dal desteği, boşluk işleme ve evrim modeli ayarları.
-5. Seçilim testinin hipotezi, yöntemi, kapsamı ve tam sonuç tablosu.
-6. Analiz adımlarını çalıştıran komutlar veya betikler.
+1. Database accession number, version, and download date for each sequence.
+2. Sources of raw sequences and the alignments used in the analysis.
+3. Versions of MEGA and other software used.
+4. Tree-building, bootstrap/branch support, gap-handling, and evolutionary model settings.
+5. Hypothesis, method, scope, and full results table of the selection test.
+6. Commands or scripts used to execute the analytical steps.
 
-## Atıf ve kaynaklar
+## Citations and references
 
-AAV VP1 biyolojisi, kapsid evrimi, rekombinasyon ve seçilim yöntemleri için Türkçe kaynaklı değerlendirme ve seçilmiş birincil yayınlar [literatür taramasında](literature-review/literature-review-tr.md) yer almaktadır.
+An evaluation and selected primary publications on AAV VP1 biology, capsid evolution, recombination, and selection methods are available in the [literature review](literature-review/literature-review-tr.md).
 
 ---
 
 <div align="center">
 
-*Düzenli analiz materyali · Açık ve dikkatli yorum · İzlenebilir bilimsel çalışma*
+*Structured analytical material · Clear and careful interpretation · Traceable scientific work*
 
 </div>
