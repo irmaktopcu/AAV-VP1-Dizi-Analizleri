@@ -3,7 +3,7 @@
 **Language:** English  
 **Scope:** AAV1–AAV9 VP1 alignments, amino acid/nucleotide composition, NJ and ML phylogenies, MEGA Z-test screenshot  
 **Researcher:** Alperen Göçmen  
-**Supervisor:** Irmak Şevval Topçu  
+**Supervisor:** Irmak Şevval Topcu  
 **Status:** Literature-based background and interpretation framework for existing files. This document is not a new bioinformatics analysis result.
 
 ## 1. Summary
