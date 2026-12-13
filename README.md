@@ -76,7 +76,7 @@ To allow the analysis to be independently replicated, adding the following infor
 
 ## Citations and references
 
-An evaluation and selected primary publications on AAV VP1 biology, capsid evolution, recombination, and selection methods are available in the [literature review](literature-review/literature-review-tr.md).
+An evaluation and selected primary publications on AAV VP1 biology, capsid evolution, recombination, and selection methods are available in the [literature review](literature-review/literature-review-en.md).
 
 ---
 
